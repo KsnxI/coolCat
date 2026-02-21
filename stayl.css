@@ -1,0 +1,13 @@
+.card {
+  background-color: beige;
+  border: 1px solid gray; 
+}
+
+.card.active {
+  background-color: pink;
+  border: 2px solid red; 
+}
+
+.card.active img {
+  width: 250px;
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Котики</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <style>
+        body { font-family: system-ui, Arial, sans-serif; background:#f6f7fb; margin:0; padding:24px; }
+            .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+            .card { background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 6px 16px rgba(0,0,0,.08); border:1px solid #eee; }
+            .card__img { width:100%; height:180px; object-fit:cover; display:block; }
+            .card__body { padding:12px 14px 14px; }
+            .row { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+            .name { margin:0; font-size:18px; }
+            .badge { font-size:12px; padding:4px 8px; border-radius:999px; background:#eee; }
+            .fav { border:2px solid #f37e93; }
+            .fav .badge { background:#ed7d91; color:#fff; }
+            .meta { margin:8px 0 10px; color:#444; font-size:14px; display:flex; gap:10px; flex-wrap:wrap; }
+            .stars { font-size:18px; letter-spacing:1px; }
+            .stars .on { color:#f5b301; }
+            .stars .off { color:#d9d9d9; }
+            .desc { margin:10px 0 0; color:#333; font-size:13px; line-height:1.35; }
+    </style>
+  
+  <<h1 style="margin:0 0 14px;">Котики</h1>
+    <div id="cats" class="grid"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
